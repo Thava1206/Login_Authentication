@@ -1,0 +1,23 @@
+{
+  "name": "login_authentication",
+  "version": "1.0.0",
+  "description": "Login",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thava1206/Login_Authentication.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Thava1206/Login_Authentication/issues"
+  },
+  "homepage": "https://github.com/Thava1206/Login_Authentication#readme",
+  "dependencies": {
+    "next": "^16.5.1"
+  }
+}
